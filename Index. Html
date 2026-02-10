@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Frozen Maps Roblox</title>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Roboto', sans-serif; }
+    body { background-color: #f0f4f8; color: #333; }
+    header { background: #4fc3f7; padding: 20px; text-align: center; color: white; }
+    header h1 { font-size: 2rem; }
+    nav { text-align: center; margin: 15px 0; }
+    nav a { margin: 0 10px; color: #007acc; text-decoration: none; font-weight: bold; }
+    nav a:hover { text-decoration: underline; }
+
+    .container { max-width: 1200px; margin: 20px auto; padding: 0 15px; }
+    .map-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); gap: 20px; }
+    .map-card { background: white; border-radius: 10px; overflow: hidden; box-shadow: 0 4px 6px rgba(0,0,0,0.1); transition: transform 0.2s; }
+    .map-card:hover { transform: translateY(-5px); }
+    .map-card img { width: 100%; height: 150px; object-fit: cover; }
+    .map-card .info { padding: 15px; }
+    .map-card h2 { font-size: 1.2rem; margin-bottom: 10px; }
+    .map-card p { font-size: 0.9rem; margin-bottom: 10px; color: #555; }
+    .map-card .price { font-weight: bold; margin-bottom: 10px; }
+    .map-card button { background: #4fc3f7; color: white; border: none; padding: 10px; width: 100%; border-radius: 5px; cursor: pointer; font-weight: bold; }
+    .map-card button:hover { background: #039be5; }
+
+    footer { text-align: center; padding: 20px; background: #e0f7fa; margin-top: 40px; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Frozen Maps Roblox</h1>
+    <p>Temukan maps terbaik untuk game Roblox kamu!</p>
+  </header>
+
+  <nav>
+    <a href="#maps">Maps</a>
+    <a href="#about">Tentang</a>
+    <a href="#contact">Kontak</a>
+  </nav>
+
+  <div class="container" id="maps">
+    <h2>Daftar Maps</h2>
+    <div class="map-grid">
+      <div class="map-card">
+        <img src="https://via.placeholder.com/250x150.png?text=Map+1" alt="Map 1">
+        <div class="info">
+          <h2>Frozen Mountain</h2>
+          <p>Map gunung es dengan detail realistis, cocok untuk petualangan Roblox.</p>
+          <div class="price">Rp50.000</div>
+          <button onclick="alert('Terima kasih telah membeli Frozen Mountain!')">Beli Sekarang</button>
+        </div>
+      </div>
+
+      <div class="map-card">
+        <img src="https://via.placeholder.com/250x150.png?text=Map+2" alt="Map 2">
+        <div class="info">
+          <h2>Ice Basecamp</h2>
+          <p>Basecamp es yang luas, lengkap dengan jalan akses dan terrain realistis.</p>
+          <div class="price">Rp75.000</div>
+          <button onclick="alert('Terima kasih telah membeli Ice Basecamp!')">Beli Sekarang</button>
+        </div>
+      </div>
+
+      <div class="map-card">
+        <img src="https://via.placeholder.com/250x150.png?text=Map+3" alt="Map 3">
+        <div class="info">
+          <h2>Snow Valley</h2>
+          <p>Valley bersalju dengan pemandangan epic, ideal untuk roleplay dan adventure.</p>
+          <div class="price">Rp60.000</div>
+          <button onclick="alert('Terima kasih telah membeli Snow Valley!')">Beli Sekarang</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="container" id="about">
+    <h2>Tentang Frozen Maps</h2>
+    <p>Kami menyediakan maps Roblox berkualitas tinggi, dibuat khusus untuk meningkatkan pengalaman bermainmu. Setiap map dirancang dengan detail dan interaktivitas terbaik agar game kamu lebih seru!</p>
+  </div>
+
+  <div class="container" id="contact">
+    <h2>Kontak</h2>
+    <p>Email: <a href="mailto:frozenmaps@example.com">frozenmaps@example.com</a></p>
+    <p>WhatsApp: <a href="https://wa.me/6281234567890" target="_blank">+62 812-3456-7890</a></p>
+  </div>
+
+  <footer>
+    &copy; 2026 Frozen Maps Roblox. All rights reserved.
+  </footer>
+</body>
+</html>
